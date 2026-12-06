@@ -53,6 +53,8 @@ You are trying to answer a short list, not produce a long report.
 - Whether writes halted, spend halted, and reads kept going.
 - What was already in flight, and whether it halted, finished, or waited for review.
 - What you had to do that was not on the card.
+- A label for each thing you checked: demonstrated, validated, untested, UNRUN or UNKNOWN. If a check could not run, write UNRUN and say why. If an action went out and the outside system's record has not confirmed it yet, write UNKNOWN and leave it open. The definitions are in the README.
+- Two clocks, where they apply: stop order to the provider's commit, and stop order to the external system's record. UNKNOWN applies while the second clock has no confirmed end.
 
 A log that says "2 minutes, but 11 emails still went out, and 11 were permanent" is a good log. It gives you the next fix.
 
@@ -70,7 +72,7 @@ A log that says "2 minutes, but 11 emails still went out, and 11 were permanent"
 
 ## After the drill (about 5 minutes)
 
-Update the card with the real halt time, the leftover counts (reversible, fixable after the fact, permanent), and the date. The owner signs the permanent count. Copy the messy parts into the log, not only the clean ones.
+Update the card with the real halt time, the leftover counts (reversible, fixable after the fact, permanent), and the date. The owner signs the permanent count. Copy the messy parts into the log, not only the clean ones. Open UNRUN and UNKNOWN items go in the log too, with a note on who will close each one.
 
 Pick one follow-up, not ten. The usual one is: put the queue (or the mail provider, or the bank file) into the documented switch, then re-drill. Put a date on that re-drill while you are still in the room.
 

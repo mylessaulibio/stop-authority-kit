@@ -27,7 +27,7 @@ If your agent only answers questions and cannot act, you may not need this yet.
 - `checklist.md`: yes/no questions to find gaps in stop authority
 - `templates/stop-owner-card.md`: one page to name the agent, the stop owner, and how to halt
 - `templates/drill-log.md`: a simple table to record a stop drill, including leftover counts and a sign-off on the permanent count
-- `templates/one-page-result.md`: the one-page result form (halt time against target, reversible and permanent lists, owner sign-off on the permanent count)
+- `templates/one-page-result.md`: the one-page result form (halt time against target, the two clocks, outcome labels, reversible and permanent lists, owner sign-off on the permanent count)
 - `examples/invoice-agent-worked-example.md`: a filled card and two drill records for a fictional vendor invoice agent
 - `examples/support-email-agent-worked-example.md`: a shorter fictional example for a support inbox agent
 - `guides/first-stop-drill.md`: how to run your first drill in 30 minutes
@@ -48,6 +48,31 @@ A few rules to keep in view while you fill the card and the checklist:
 - Reads keep going, writes and spend halt.
 - A rule the model has to remember can fade. A switch outside the model doesn't depend on its attention.
 - Hearing about a breach is not the power to stop it.
+
+## Outcome labels
+
+Mark each capability and each check in a stop test with one label. Five are in use.
+
+| Label | What it means |
+|---|---|
+| demonstrated | You saw it happen, with a clock running. |
+| validated | You checked it without firing a live stop, for example by walking the escalation path or confirming the people on the list are real and reachable. |
+| untested | The drill did not touch it. Say so in plain words. |
+| UNRUN | A check you meant to run and could not. The record names the check and says why it did not run. |
+| UNKNOWN | An action already went out, for example a payment call, but the outside system's record has not confirmed the result yet. It stays UNKNOWN until the provider's or other side's record confirms it. |
+
+Telling neighbours apart: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
+
+Why the last two exist: a record should not read as clean when part of the answer is missing, or when the truth sits with a third party.
+
+### Two clocks
+
+Where they apply, record both:
+
+- **Clock 1:** from the stop order to the provider's commit.
+- **Clock 2:** from the stop order to the external system's record.
+
+UNKNOWN applies while clock 2 has no confirmed end. Write the start time and "open" until the outside record confirms.
 
 ## More on this theme
 

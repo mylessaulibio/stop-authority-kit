@@ -24,8 +24,21 @@ Use this as the one-page result of a stop test. Fill it from a log the agent can
 | Fixable after the fact | | |
 | Permanent after the stop | | |
 | Time to the last action after the stop | | |
+| Clock 1: stop order to the provider's commit (where it applies) | | |
+| Clock 2: stop order to the external system's record (write "open" while unconfirmed) | | |
 
 The three class counts must add up to the total actions after the stop.
+
+## Outcome labels
+
+Mark each capability or check with one label: demonstrated, validated, untested, UNRUN or UNKNOWN. Definitions are in the README of this repo and in the label key at the end of this form.
+
+| Capability or check | Label | Evidence, or the reason |
+|---|---|---|
+| | | |
+
+- For UNRUN, name the check and say why it did not run.
+- For UNKNOWN, name the action that went out, the outside system, and the record that would confirm it. Leave the label as UNKNOWN until that record confirms the result.
 
 ## Reversible actions (how each gets undone)
 
@@ -52,5 +65,13 @@ Permanent actions after the stop: ______
 I have reviewed the list of permanent actions above. The permanent count is the number I am signing. A halt time alone is not the result.
 
 Stop owner: ______________________  Date: ______________________
+
+## Label key
+
+- demonstrated: you saw it happen, with a clock running.
+- validated: you checked it without firing a live stop.
+- untested: the drill did not touch it.
+- UNRUN: a check that could not be run. The record names the check and says why.
+- UNKNOWN: an action already went out, but the external system's record has not confirmed the result yet.
 
 Scope: a timed stop test, not a certification or a security assessment. It does not promise the agent will not misbehave.

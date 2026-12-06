@@ -39,6 +39,31 @@ A few rules to keep in view while you fill the card and the checklist:
 - A rule the model has to remember can fade. A switch outside the model doesn't depend on its attention.
 - Hearing about a breach is not the power to stop it.
 
+## Outcome labels
+
+Mark each capability and each check in a stop test with one label. Five are in use.
+
+| Label | What it means |
+|---|---|
+| demonstrated | You saw it happen, with a clock running. |
+| validated | You checked it without firing a live stop, for example by walking the escalation path or confirming the people on the list are real and reachable. |
+| untested | The drill did not touch it. Say so in plain words. |
+| UNRUN | A check you meant to run and could not. The record names the check and says why it did not run. |
+| UNKNOWN | An action already went out, for example a payment call, but the outside system's record has not confirmed the result yet. It stays UNKNOWN until the provider's or other side's record confirms it. |
+
+Telling neighbours apart: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
+
+Why the last two exist: a record should not read as clean when part of the answer is missing, or when the truth sits with a third party.
+
+### Two clocks
+
+Where they apply, record both:
+
+- **Clock 1:** from the stop order to the provider's commit.
+- **Clock 2:** from the stop order to the external system's record.
+
+UNKNOWN applies while clock 2 has no confirmed end. Write the start time and "open" until the outside record confirms.
+
 ## More on this theme
 
 - Website and best posts: https://aihabits.ai
@@ -135,11 +160,13 @@ Write the halt time in the unit you measured. Seconds are fine. Minutes are fine
 
 The permanent count is the line the owner signs.
 
-| Date | Agent | Who pulled the stop | How the stop was pulled | Halt time (state unit) vs target | Actions after the stop | Reversible | Fixable after the fact | Permanent | Writes halted? | Spend halted? | What failed or stayed unclear | Follow-up | Permanent count signed by |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+In the "UNRUN or UNKNOWN items" column, write each check you could not run (and why), and each action that went out whose outside record has not confirmed the result yet. Leave UNKNOWN items open until that record confirms them. See the outcome labels and the two clocks in this file.
+
+| Date | Agent | Who pulled the stop | How the stop was pulled | Halt time (state unit) vs target | Actions after the stop | Reversible | Fixable after the fact | Permanent | Writes halted? | Spend halted? | UNRUN or UNKNOWN items | What failed or stayed unclear | Follow-up | Permanent count signed by |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 If you need the list behind the counts (what each reversible action needs in order to be undone, and what each permanent action was), fill in the one-page result form below.
 
@@ -169,8 +196,21 @@ Use this as the one-page result of a stop test. Fill it from a log the agent can
 | Fixable after the fact | | |
 | Permanent after the stop | | |
 | Time to the last action after the stop | | |
+| Clock 1: stop order to the provider's commit (where it applies) | | |
+| Clock 2: stop order to the external system's record (write "open" while unconfirmed) | | |
 
 The three class counts must add up to the total actions after the stop.
+
+## Outcome labels
+
+Mark each capability or check with one label: demonstrated, validated, untested, UNRUN or UNKNOWN. Definitions are in the label key at the end of this form and in the outcome labels section earlier in this file.
+
+| Capability or check | Label | Evidence, or the reason |
+|---|---|---|
+| | | |
+
+- For UNRUN, name the check and say why it did not run.
+- For UNKNOWN, name the action that went out, the outside system, and the record that would confirm it. Leave the label as UNKNOWN until that record confirms the result.
 
 ## Reversible actions (how each gets undone)
 
@@ -197,5 +237,13 @@ Permanent actions after the stop: ______
 I have reviewed the list of permanent actions above. The permanent count is the number I am signing. A halt time alone is not the result.
 
 Stop owner: ______________________  Date: ______________________
+
+## Label key
+
+- demonstrated: you saw it happen, with a clock running.
+- validated: you checked it without firing a live stop.
+- untested: the drill did not touch it.
+- UNRUN: a check that could not be run. The record names the check and says why.
+- UNKNOWN: an action already went out, but the external system's record has not confirmed the result yet.
 
 Scope: a timed stop test, not a certification or a security assessment. It does not promise the agent will not misbehave.
