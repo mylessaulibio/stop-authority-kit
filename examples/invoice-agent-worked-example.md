@@ -1,6 +1,6 @@
 # Vendor Invoice Agent: a worked example
 
-**This is a fictional illustration.** Basin & Bolt Supply is not a real company, the people named here are not clients, and every time, count, and dollar figure below was written for teaching. Do not read any of it as a measured result from a live deployment.
+**This is a notional illustration.** Basin & Bolt Supply is not a real company, the people named here are not clients, and every time, count, and dollar figure below was written for teaching. Do not read any of it as a measured result from a live deployment.
 
 The forms are the same ones in `templates/`. The point of this page is to show what they look like after a team has actually filled them in and run the drill twice.
 

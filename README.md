@@ -10,9 +10,9 @@ This is a short operator kit, not a substitute for fuller frameworks such as [OW
 
 ## See it filled in
 
-[A vendor invoice agent at a mid-size wholesaler](examples/invoice-agent-worked-example.md) is a fictional walkthrough with a completed stop owner card, a first drill where queued mail and payments kept going, and the re-drill after they fixed the switch.
+[A vendor invoice agent at a mid-size wholesaler](examples/invoice-agent-worked-example.md) is a notional walkthrough with a completed stop owner card, a first drill where queued mail and payments kept going, and the re-drill after they fixed the switch.
 
-There is also a shorter fictional write-up of [a customer-support email agent](examples/support-email-agent-worked-example.md).
+There is also a shorter notional write-up of [a customer-support email agent](examples/support-email-agent-worked-example.md).
 
 When you want to run your own, use [Your first stop drill](guides/first-stop-drill.md). It is a 30-minute walkthrough of prep, roles, what to measure, and the ways a stop often fails in practice.
 
@@ -28,8 +28,8 @@ If your agent only answers questions and cannot act, you may not need this yet.
 - `templates/stop-owner-card.md`: one page to name the agent, the stop owner, and how to halt
 - `templates/drill-log.md`: a simple table to record a stop drill, including leftover counts and a sign-off on the permanent count
 - `templates/one-page-result.md`: the one-page result form (halt time against target, the two clocks, outcome labels, reversible and permanent lists, owner sign-off on the permanent count)
-- `examples/invoice-agent-worked-example.md`: a filled card and two drill records for a fictional vendor invoice agent
-- `examples/support-email-agent-worked-example.md`: a shorter fictional example for a support inbox agent
+- `examples/invoice-agent-worked-example.md`: a filled card and two drill records for a notional vendor invoice agent
+- `examples/support-email-agent-worked-example.md`: a shorter notional example for a support inbox agent
 - `guides/first-stop-drill.md`: how to run your first drill in 30 minutes
 - `stop-authority-kit.md`: the same kit in one file, for printing or sharing
 

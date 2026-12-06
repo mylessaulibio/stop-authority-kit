@@ -1,6 +1,6 @@
 # Support email agent: a shorter worked example
 
-**This is a fictional illustration.** Lark & Pine Dental is not a real practice, the people named here are not clients, and the times and counts below were written for teaching. Do not read any of it as a measured result from a live deployment.
+**This is a notional illustration.** Lark & Pine Dental is not a real practice, the people named here are not clients, and the times and counts below were written for teaching. Do not read any of it as a measured result from a live deployment.
 
 This is the same kit on a smaller agent: a support inbox that can send mail and issue small refunds.
 
