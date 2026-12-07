@@ -2,6 +2,14 @@
 
 A free kit to answer one question: who can stop your AI agent, and how fast?
 
+## Start here (about 60 seconds)
+
+Open the filled-in example: [a vendor invoice agent at a mid-size wholesaler](examples/invoice-agent-worked-example.md). You will see a completed stop owner card, a first drill where queued mail and payments kept going, and the re-drill after they fixed the switch.
+
+Ready to run your own? Use [Your first stop drill](guides/first-stop-drill.md).
+
+Not sure your stop works yet? The free Brake Drill self-check takes ten questions and stays private: https://killswitch.aihabits.ai. For short skills that help you fill the card and walk the drill, see [stop-authority-skills](https://github.com/mylessaulibio/stop-authority-skills).
+
 This is not software you install. It is a short checklist, a one-page owner card, a drill log, and a one-page result form. Print them or fill them in as markdown.
 
 If blank forms make you stall, start with a filled-in example. You will see how the card and the log look once they are filled in, including a first drill that did not go cleanly.
