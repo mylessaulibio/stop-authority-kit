@@ -88,6 +88,12 @@ UNKNOWN applies while clock 2 has no confirmed end. Write the start time and "op
 - Newsletter: https://clarityarchitecture.substack.com
 - Brake Drill, a short companion on the same theme: https://killswitch.aihabits.ai
 
+Related repos, if you want code next to the paper:
+
+- [stop-authority](https://github.com/mylessaulibio/stop-authority): a Python package to list what an agent did after a stop, plus a fail-closed guard and a blast radius scan
+- [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): a sandbox Stop Test on notional agents
+- [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): real AI agent incidents, each scored on three stop numbers, with sources
+
 Questions or want a second pair of eyes on your first drill? myles@aihabits.ai
 
 This kit is free under the MIT License. Copyright Myles Saulibio, 2026.

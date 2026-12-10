@@ -4,6 +4,16 @@ All notable changes to this kit are listed here, newest first. The format follow
 
 ## Unreleased
 
+### 2026-12-10: Related repos in the README
+
+**Intent**
+
+Add a short list of the three related code repos under "More on this theme".
+
+**Purpose**
+
+Someone who finishes the paper kit can find the package, the sandbox Stop Test and the incident ledger without leaving the page.
+
 ### 2026-12-06: UNRUN and UNKNOWN outcome labels, and two clocks
 
 **Intent**
