@@ -94,6 +94,6 @@ Related repos, if you want code next to the paper:
 - [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): a sandbox Stop Test on notional agents
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): real AI agent incidents, each scored on three stop numbers, with sources
 
-Questions or want a second pair of eyes on your first drill? Start with the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit
+Questions? Open an issue on this repo. Want a second pair of eyes on your first drill? Run the Brake Drill, then book the free 15-minute read-back from your result page: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit
 
 This kit is free under the MIT License. Copyright Myles Saulibio, 2026.
