@@ -68,9 +68,9 @@ UNKNOWN applies while clock 2 has no confirmed end. Write the start time and "op
 
 - Website and best posts: https://aihabits.ai
 - Newsletter: https://clarityarchitecture.substack.com
-- Brake Drill, a short companion on the same theme: https://killswitch.aihabits.ai
+- Brake Drill, a short companion on the same theme: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit
 
-Questions or want a second pair of eyes on your first drill? myles@aihabits.ai
+Questions or want a second pair of eyes on your first drill? Start with the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit
 
 This kit is free under the MIT License. Copyright Myles Saulibio, 2026.
 

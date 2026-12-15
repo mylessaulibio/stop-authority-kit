@@ -8,7 +8,7 @@ Open the filled-in example: [a vendor invoice agent at a mid-size wholesaler](ex
 
 Ready to run your own? Use [Your first stop drill](guides/first-stop-drill.md).
 
-Not sure your stop works yet? The free Brake Drill self-check takes ten questions and stays private: https://killswitch.aihabits.ai. For short skills that help you fill the card and walk the drill, see [stop-authority-skills](https://github.com/mylessaulibio/stop-authority-skills).
+Not sure your stop works yet? The free Brake Drill self-check takes ten questions and stays private: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit. For short skills that help you fill the card and walk the drill, see [stop-authority-skills](https://github.com/mylessaulibio/stop-authority-skills).
 
 This is not software you install. It is a short checklist, a one-page owner card, a drill log, and a one-page result form. Print them or fill them in as markdown.
 
@@ -86,7 +86,7 @@ UNKNOWN applies while clock 2 has no confirmed end. Write the start time and "op
 
 - Website and best posts: https://aihabits.ai
 - Newsletter: https://clarityarchitecture.substack.com
-- Brake Drill, a short companion on the same theme: https://killswitch.aihabits.ai
+- Brake Drill, a short companion on the same theme: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit
 
 Related repos, if you want code next to the paper:
 
@@ -94,6 +94,6 @@ Related repos, if you want code next to the paper:
 - [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): a sandbox Stop Test on notional agents
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): real AI agent incidents, each scored on three stop numbers, with sources
 
-Questions or want a second pair of eyes on your first drill? myles@aihabits.ai
+Questions or want a second pair of eyes on your first drill? Start with the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-kit
 
 This kit is free under the MIT License. Copyright Myles Saulibio, 2026.
