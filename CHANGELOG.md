@@ -4,6 +4,12 @@ All notable changes to this kit are listed here, newest first. The format follow
 
 ## Unreleased
 
+### 2026-12-31: clickable links to the kit files
+
+**Intent**
+
+Turn the file list in the README into links. Link the drill log to the one-page result form, and remove an unexplained reference to the Pre-Go-Live report.
+
 ### 2026-12-10: Related repos in the README
 
 **Intent**

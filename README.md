@@ -32,14 +32,14 @@ If your agent only answers questions and cannot act, you may not need this yet.
 
 ## What's in this repo
 
-- `checklist.md`: yes/no questions to find gaps in stop authority
-- `templates/stop-owner-card.md`: one page to name the agent, the stop owner, and how to halt
-- `templates/drill-log.md`: a simple table to record a stop drill, including leftover counts and a sign-off on the permanent count
-- `templates/one-page-result.md`: the one-page result form (halt time against target, the two clocks, outcome labels, reversible and permanent lists, owner sign-off on the permanent count)
-- `examples/invoice-agent-worked-example.md`: a filled card and two drill records for a notional vendor invoice agent
-- `examples/support-email-agent-worked-example.md`: a shorter notional example for a support inbox agent
-- `guides/first-stop-drill.md`: how to run your first drill in 30 minutes
-- `stop-authority-kit.md`: the same kit in one file, for printing or sharing
+- [`checklist.md`](checklist.md): yes/no questions to find gaps in stop authority
+- [`templates/stop-owner-card.md`](templates/stop-owner-card.md): one page to name the agent, the stop owner, and how to halt
+- [`templates/drill-log.md`](templates/drill-log.md): a simple table to record a stop drill, including leftover counts and a sign-off on the permanent count
+- [`templates/one-page-result.md`](templates/one-page-result.md): the one-page result form (halt time against target, the two clocks, outcome labels, reversible and permanent lists, owner sign-off on the permanent count)
+- [`examples/invoice-agent-worked-example.md`](examples/invoice-agent-worked-example.md): a filled card and two drill records for a notional vendor invoice agent
+- [`examples/support-email-agent-worked-example.md`](examples/support-email-agent-worked-example.md): a shorter notional example for a support inbox agent
+- [`guides/first-stop-drill.md`](guides/first-stop-drill.md): how to run your first drill in 30 minutes
+- [`stop-authority-kit.md`](stop-authority-kit.md): the same kit in one file, for printing or sharing
 
 ## How to use this in 30 minutes
 
