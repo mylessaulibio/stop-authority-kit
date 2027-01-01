@@ -1,0 +1,28 @@
+# Basic checks for the kit files: every file is readable text, the kit files are present,
+# and every relative link in a markdown file points to a file that exists.
+# Checks only. This workflow never publishes, tags or releases anything.
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate kit files
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Check kit files and links
+        run: python .github/scripts/validate_kit.py
